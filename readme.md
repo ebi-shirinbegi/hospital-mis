@@ -96,9 +96,6 @@ hospital-mis/
 4. Push to the branch
 5. Create a Pull Request
 
-## Support
-For technical support, please email: support@hmis.com
-
 ## License
 This project is licensed under the MIT License - see the LICENSE.md file for details
 
